@@ -12,3 +12,5 @@ http://jnst.hateblo.jp/entry/2014/12/15/200542
 http://blog.n-z.jp/blog/2016-12-04-ssh-ed25519.html
 
 https://linuxfan.info/ssh-ed25519
+
+https://crypto.stackexchange.com/questions/5944/why-do-all-ssh-rsa-keys-begin-with-aaaab3nzac1yc
